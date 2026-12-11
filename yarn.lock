@@ -813,14 +813,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vercel/ncc@npm:0.45.0":
-  version: 0.45.0
-  resolution: "@vercel/ncc@npm:0.45.0"
+"@vercel/ncc@npm:0.45.1":
+  version: 0.45.1
+  resolution: "@vercel/ncc@npm:0.45.1"
   dependencies:
     node-gyp: "npm:latest"
   bin:
     ncc: dist/ncc/cli.js
-  checksum: 10c0/e6b931654c47b0af3b53feebf53760efdc97a0dc6689fbc4b6c37f674150f0396047d0c96d1b02513fe1d43d4ff038050f8752adf58efc849219c9e2775b5f68
+  checksum: 10c0/92d9ca8437ec2751396ee70fd40b315170c6e0f75d3ca25004ee0adfa2da3b3ff46d17eb339745e167181e10ce7f3a7e867a1d8095102c760d65ed006658462c
   languageName: node
   linkType: hard
 
@@ -4590,7 +4590,7 @@ __metadata:
     "@types/chai": "npm:5.2.3"
     "@types/dirty-chai": "npm:2.0.5"
     "@types/node": "npm:26.6.11"
-    "@vercel/ncc": "npm:0.45.0"
+    "@vercel/ncc": "npm:0.45.1"
     auto-changelog: "npm:2.7.0"
     chai: "npm:4.5.0"
     cross-env: "npm:10.1.0"
