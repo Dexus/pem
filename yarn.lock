@@ -3968,12 +3968,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"marked@npm:18.4.0":
-  version: 18.4.0
-  resolution: "marked@npm:18.4.0"
+"marked@npm:18.4.4":
+  version: 18.4.4
+  resolution: "marked@npm:18.4.4"
   bin:
     marked: bin/marked.js
-  checksum: 10c0/8f2218293b1fe260f1d0252e758353ffd4a06ce744d795ad26e461ecc8e86355b7311ae42e6241a2e8d629fefd61abef45f2d6bec6b55197469bc9b5a516f439
+  checksum: 10c0/5601f49a977871485f63e164c7742d1ffbe266ac776981e4e7afcc8df50b8458d68f4cb049070171322f687a4f3d2bf4f6b4cdad60d33243fc61095f41ffaafa
   languageName: node
   linkType: hard
 
@@ -4608,7 +4608,7 @@ __metadata:
     eslint-plugin-promise: "npm:7.3.0"
     globals: "npm:17.15.0"
     jsdoc: "npm:4.0.5"
-    marked: "npm:18.4.0"
+    marked: "npm:18.4.4"
     mocha: "npm:^12.0.3"
     nyc: "npm:18.0.0"
     tsd: "npm:0.33.0"
